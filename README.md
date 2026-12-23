@@ -9,11 +9,13 @@ A responsive bootcamp student directory built with React and Vite.
 - Responsive desktop and mobile layouts
 - Accessible navigation and search controls
 
-## Run locally
+## Screenshots
 
-```bash
-npm install
-npm run dev
-```
+### Desktop
 
- 
+![Desktop view](./public/screenshots/desktop.png)
+
+### Mobile
+
+![Mobile view](./public/screenshots/mobile.png)
+
